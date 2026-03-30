@@ -13,7 +13,7 @@ ConwayGenesisFile: genesis/shelley/genesis.conway.json
 ByronGenesisHash: 4f0f35eb49562354c5b686e381ff6159d651616e6b83efee2f6d8bcc60d0cded
 ShelleyGenesisHash: 2dc036ec7f13994762414806fd83efe6e04086b8b978d0f8093cfa33e5668eea
 AlonzoGenesisHash: 501e2702bddac606c398acf9733af26857de5c0424f6e421ea524cf7a0c30f99
-ConwayGenesisHash: 72a8e84c684b44e6b7530b6861582c5fa2db112f5b56e38505f987f34f8ffa66
+ConwayGenesisHash: 94f5a0eaa77b789bdae334137413b4729fa04926410d4394c2c41fd3754cfb73
 #SocketPath: db/node.socket
 
 ##### Blockfetch Protocol
